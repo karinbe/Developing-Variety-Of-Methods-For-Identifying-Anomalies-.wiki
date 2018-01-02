@@ -4,5 +4,5 @@
 
 * [Alpha version](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Alpha-version)
   * [Machine learning](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Machine-learning)
-  * [Lempel-Ziv](https://github.com/karinbe/anomaly_in_cyber_networks/wiki/Alpha_version/Lempel_Ziv)
-  * [Entropy](https://github.com/karinbe/anomaly_in_cyber_networks/wiki/Alpha_version/Entropy)
+  * [Lempel-Ziv](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Lempel-Ziv)
+  * [Entropy](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Entropy)
