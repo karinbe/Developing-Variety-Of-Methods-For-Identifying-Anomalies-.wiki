@@ -1,9 +1,4 @@
-%% Import data from spreadsheet
-% Script for importing data from the following spreadsheet:
-%
-%    Workbook: C:\Users\קארין\Desktop\ourTest.xlsx
-%    Worksheet: גיליון1
-%
+
 % To extend the code for use with different selected data or a different
 % spreadsheet, generate a function instead of a script.
 
