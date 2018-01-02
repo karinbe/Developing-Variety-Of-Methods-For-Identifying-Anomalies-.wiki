@@ -1,3 +1,0 @@
-Welcome to our Alpha version...
-
-[Machine-learning](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Alpha_version/Machine_learning)
