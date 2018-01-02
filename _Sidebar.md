@@ -2,7 +2,7 @@
 
 * [Project Management Board](https://github.com/karinbe/anomaly_in_cyber_networks/projects/1)
 
-* [Alpha version](https://github.com/karinbe/anomaly_in_cyber_networks/wiki/Alpha_version)
+* [Alpha version](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Alpha-version)
   * [Machine learning](https://github.com/karinbe/anomaly_in_cyber_networks/wiki/Alpha_version/Machine_learning)
   * [Lempel-Ziv](https://github.com/karinbe/anomaly_in_cyber_networks/wiki/Alpha_version/Lempel_Ziv)
   * [Entropy](https://github.com/karinbe/anomaly_in_cyber_networks/wiki/Alpha_version/Entropy)
