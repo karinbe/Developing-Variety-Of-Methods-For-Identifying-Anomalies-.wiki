@@ -1,9 +1,11 @@
-% Important note: the input mast contain numbers only.
-
 rng default; % For reproducibility
 
 % Import the data:
 [~, ~, raw] = xlsread('C:\Users\bm\Desktop\matlab\table1text.xlsx','גיליון1','A2:D11');
+ 
+% Replace non-numeric cells with 0.0
+R = cellfun(@(x) (~isnumeric(x) && ~islogical(x)) || isnan(x),raw); % Find non-numeric cells
+raw(R) = {0.0}; % Replace non-numeric cells
 
 % Create output variable:
 data = reshape([raw{:}],size(raw));
@@ -23,7 +25,6 @@ for i = 2:columns-1
     for j = i+1:columns
         matrix = [data(:,i), data(:,j)]; % This matrix always have 2 rows - i and j
         status = 0; % Who is bigger - group 1 or group 2
-        disp(matrix);
 %         figure;
 %         plot(matrix(:,1), matrix(:,2), strcat('k',symbol(counter)));
 %         title 'Randomly Generated Data';
@@ -73,12 +74,12 @@ for i = 2:columns-1
     end
 end
 
-A = mean(arrayCouter); % Average
-B = median(arrayCouter); % Median
+average = mean(arrayCouter); % Average
+median = median(arrayCouter); % Median
 
 % Anomalies will be declared only in cases where the value is higher than both average and median
 for i = 1:length(arrayCouter)
-    if arrayCouter(i) > A && arrayCouter(i) > B
+    if arrayCouter(i) > average && arrayCouter(i) > median
         disp(data(i,1) + " is Anomaly.");
     end
 end
