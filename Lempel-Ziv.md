@@ -74,7 +74,7 @@ V2...:
 rng default; % For reproducibility
 
 % Import the data:
-[~, ~, raw] = xlsread('C:\Users\bm\Desktop\matlab\table1text.xlsx','גיליון1','A2:D11');
+[~, ~, raw] = xlsread('C:\Users\bm\Documents\MATLAB\matlab\table1text.xlsx','גיליון1','A2:D6');
  
 % Replace non-numeric cells with 0.0:
 R = cellfun(@(x) (~isnumeric(x) && ~islogical(x)) || isnan(x),raw); % Find non-numeric cells
@@ -135,39 +135,30 @@ for i = 1:currentDictIndex-1
     finallDict(i) = dict(i);
 end
 
-% disp(dict);
- disp(finallDict);
- disp(fatherLocation);
-
-% % Build & draw the tree:
-% nodes = strings(1,dataLength);
-% for i = 1:dataLength
-%     index = fatherLocation(i);
-%     if index == 0
-%         nodes(i) = ''; % Root
-%     else
-%         nodes(i) = finallDict(index);
-%     end
-% end
-
 % Build & draw the tree:
 nodes = zeros(1,dataLength);
 for i = 1:dataLength
     nodes(i+1) = fatherLocation(i) + 1;
-%     index = fatherLocation(i);
-%     nodes(i+1) = nodes(index+1) + 1;
 end
-disp(nodes);
 
+counterSons = zeros(1,max(nodes));
+for i = 1:dataLength
+    counterSons(nodes(i+1)) = counterSons(nodes(i+1)) + 1;
+end
+
+lzTree = {};
+for i = 1:dataLength
+    value = char(finallDict(i));
+    size = nodes(i+1);
+    loc = findLocation(size, counterSons);
+    lzTree(loc) = {value};
+    counterSons(size) = counterSons(size) - 1;
+end
+% disp(counterSons);
 %disp(nodes);
-treeplot(nodes);
-% nodes(1) = 0; % Root
-% for i = 1:dataLength
-%     index = findIndex(finallDict, length(finallDict(i)), dataLength);
-%     nodes(index) = finallDict(i);
-% end
+%view(lzTree);
 % treeplot(nodes);
-
+% disp(lzTree);
 
 % -------------------------------------------------------------------------
 % Function that get string, array of strings and the size of the array
@@ -182,3 +173,11 @@ function fatherIndex = isFound(currentString, dict, currentDictIndex)
     end
     fatherIndex = 0;
 end
+%--------------------------------------------------------------------------
+function loc = findLocation(size, counterSons)
+    loc = 1;
+    for j = 1:size-1
+        loc = loc + counterSons(j);
+    end 
+end
+%--------------------------------------------------------------------------
