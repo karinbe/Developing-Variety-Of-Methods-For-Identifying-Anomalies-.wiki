@@ -3,3 +3,5 @@
 * [Project Management Board](https://github.com/karinbe/anomaly_in_cyber_networks/projects/1)
 
 * [Machine Learning](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Machine-Learning)
+
+* [Lempel Ziv](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Lempel-Ziv)
