@@ -1,1 +1,3 @@
 Lempel Ziv...
+
+(Iter1)[https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/blob/master/Research%20Channels/Lempel%20Ziv/Iter1/LZ.m]
