@@ -5,3 +5,5 @@
 * [Machine Learning](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Machine-Learning)
 
 * [Lempel Ziv](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Lempel-Ziv)
+
+* [Entropy](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/wiki/Entropy)
