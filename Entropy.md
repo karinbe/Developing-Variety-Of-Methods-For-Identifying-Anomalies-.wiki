@@ -4,4 +4,4 @@ The more random the variable, the greater the entropy and the opposite - the mor
 In an attempt to adapt the idea to the principles of the anomaly in a complex and closed system - when there is an evaluation of normal variable patterns, when high entropy is detected, it is claimed that we have identified an abnormal pattern and hence an anomaly.
 
 
-[Iter1]()
+[Iter1](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Entropy/iter1)
