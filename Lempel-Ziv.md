@@ -12,4 +12,4 @@
 
 תהליך כתיבת הקוד שלנו נעשה במספר איטרציות:
 
-[Iter1](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/blob/master/Research%20Channels/Lempel%20Ziv/Iter1/LZ.m)
+[Iter1](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Lempel%20Ziv/Iter1)
