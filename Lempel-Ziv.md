@@ -8,3 +8,5 @@ The development contains two stages:
 The first step is building the tree according to most table, and defining normal behavior. To do this we will quantize, that is, convert the numeric data from the table to the string, with each cell in the table converted to a letter according to ranges. After a long string is formed, we will build the dictionary and finish building the tree. The next step in developing the method is to convert all remaining rows to strings, and search them in the tree. A row whose string does not exist in the tree will be labeled as an anomaly.
 
 [Iter1](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Lempel%20Ziv/Iter1)
+
+[Iter2](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Lempel%20Ziv/Iter2)
