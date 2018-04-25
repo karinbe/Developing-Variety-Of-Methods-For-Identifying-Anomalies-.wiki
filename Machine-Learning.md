@@ -1,3 +1,3 @@
 Artificial intelligence (ML), a field of research that deals with ways that will allow the computer to perform activities which people doing. In this model we adopt the unsupervised learning method in which the system studies the data and classifies them while running. In particular, we use the Clustering technique and work with the K-means algorithm.
 
-[Iter1](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/blob/master/Research%20Channels/Machine%20Learning/Iter1/ML.m)
+[Iter1](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Machine%20Learning/Iter1)
