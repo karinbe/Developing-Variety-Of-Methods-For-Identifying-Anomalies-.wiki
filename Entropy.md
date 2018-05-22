@@ -5,3 +5,7 @@ In an attempt to adapt the idea to the principles of the anomaly in a complex an
 
 
 [Iter1](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Entropy/iter1)
+
+[Iter2](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Entropy/iter2)
+
+[Iter3](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Entropy/iter3)
