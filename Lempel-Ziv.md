@@ -12,3 +12,7 @@ The first step is building the tree according to most table, and defining normal
 [Iter2](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Lempel%20Ziv/Iter2)
 
 [Iter3](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Lempel%20Ziv/Iter3)
+
+[Iter4](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Lempel%20Ziv/Iter4)
+
+[Iter5](https://github.com/karinbe/Developing-Variety-Of-Methods-For-Identifying-Anomalies-/tree/master/Research%20Channels/Lempel%20Ziv/iter5)
